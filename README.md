@@ -1,41 +1,74 @@
-# 📝 Not Uygulaması
+# 🎓 Fırat Üniversitesi Tanıtım Projesi
 
-Kullanıcıların günlük notlarını, ders içeriklerini ve görevlerini kolayca organize etmelerini sağlayan modern ve kullanışlı bir masaüstü/web not alma uygulaması.
+Fırat Üniversitesi'ne yeni başlayacak veya üniversiteyi tanımak isteyen öğrenciler için hazırlanmış; kampüs yaşamı, bölümler ve yurt imkânları hakkında detaylı bilgi sunan modern, kullanıcı dostu bir web tanıtım platformu.
+
+> Şu an yalnızca Fırat Üniversitesi'ni kapsıyor; ileride diğer üniversiteleri de ekleyerek genişletilmesi planlanıyor.
 
 ---
 
 ## 🚀 Özellikler
 
-- ✏️ **Hızlı Not Oluşturma:** Anlık düşüncelerinizi, ders notlarınızı veya yapılacaklar listenizi kolayca kaydedin.
-- 🗂️ **Kategorizasyon:** Notlarınızı konularına veya derslerinize göre gruplayın.
-- 💾 **Yerel Veri Depolama:** Verileriniz güvenli bir şekilde bilgisayarınızda yerel olarak saklanır.
-- 🔍 **Arama ve Filtreleme:** Kaydedilen notlar arasında hızlıca arama yapın.
-- 🎨 **Sade ve Modern Arayüz:** Göz yormayan, odaklanmayı artıran minimalist tasarım.
+- **Ana Sayfa (`index.html`):** Ziyaretçileri karşılayan, üniversitenin genel atmosferini ve öne çıkan istatistiklerini (öğrenci sayısı, fakülte sayısı, kuruluş yılı vb.) tanıtan ana arayüz.
+- **Bölümler (`bolumler.html`):** Fakülteler ve bölümler hakkında detaylı bilgilerin yer aldığı, isim/fakülte/puan türüne göre arama ve filtreleme yapılabilen sayfa.
+- **Kampüs Yaşamı (`kampus.html`):** Tarihçe, yerleşkeler, ulaşım, yemekhane, kütüphane, sosyal yaşam, teknoloji ve kariyer imkânları gibi başlıklar altında tıklanabilir kartlarla detay modalları sunan rehber.
+- **Yurt İmkânları (`yurt.html`):** KYK yurtları, özel yurtlar/apartlar, kiralık ev seçenekleri ve KYK başvuru süreci hakkında rehber içerikler.
+- **Topluluklar (`topluluklar.html`):** Öğrenci kulüpleri ve topluluklar.
+- **Mezunlar & Kariyer (`mezunlar.html`):** Mezunlar ve kariyer sayfası.
+- **Elazığ Rehberi (`elazig.html`):** Öğrenciler için şehir rehberi.
+- **Kaydırma ile beliren animasyonlar (reveal):** Sayfa kaydırıldıkça bölümlerin yumuşak geçişle görünür hale gelmesi.
 
 ---
 
-## 🛠️ Teknolojiler
+## 🛠️ Kullanılan Teknolojiler
 
-Bu projede kullanılan ana teknolojiler:
-
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Masaüstü Ortamı:** Electron / Node.js
-- **Sürüm Kontrolü:** Git & GitHub
+- **HTML5** — sayfa yapı taşları ve semantik iskelet
+- **CSS3 (`style.css`)** — modern tasarım, esnek grid düzenleri ve karanlık tema
+- **JavaScript (`script.js`)** — arama/filtreleme, modal kontrolü, kaydırma animasyonları
+- **`data.js`** — bölüm (`departmentsData`) ve kampüs/yurt modal (`modalData`) içeriklerini besleyen veri dosyası
 
 ---
 
-## 💻 Kurulum ve Çalıştırma
+## 📁 Proje Dosya Yapısı
 
-Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
+```
+firat-universitesi-tanitim/
+│
+├── index.html       # Ana sayfa
+├── bolumler.html    # Bölümler ve fakülteler sayfası
+├── kampus.html      # Kampüs olanakları ve yaşam
+├── yurt.html         # Barınma ve yurt bilgileri
+├── topluluklar.html # Öğrenci toplulukları
+├── mezunlar.html    # Mezunlar ve kariyer
+├── elazig.html      # Elazığ şehir rehberi
+├── style.css         # Tasarım ve stiller
+├── script.js         # Fonksiyonellik ve interaktif kodlar
+└── data.js           # Bölüm ve modal içerik verileri
+```
 
-### Gereksinimler
+---
 
-- [Node.js](https://nodejs.org/) (v16 veya üzeri)
-- Git
+## ▶️ Yerelde Çalıştırma
 
-### Adımlar
+Herhangi bir kurulum veya derleme adımı gerekmez, tamamen statik bir site:
 
-1. **Depoyu Kopyalayın:**
-   ```bash
-   git clone [https://github.com/Halilbraim/not-uygulamasi.git](https://github.com/Halilbraim/not-uygulamasi.git)
-   cd not-uygulamasi
+1. Depoyu klonla: `git clone https://github.com/Halilbraim/buyuk-universite-tanitim-projesi.git`
+2. `index.html` dosyasını bir tarayıcıda aç (veya VS Code'da Live Server eklentisiyle çalıştır).
+
+---
+
+## 🌐 Canlı Demo
+
+https://halilbraim.github.io/buyuk-universite-tanitim-projesi/
+
+---
+
+## 📌 Bilinen Eksikler / Yapılacaklar
+
+- [ ] Kampüs ve yurt istatistikleri resmî kaynaklardan (firat.edu.tr, KYK) teyit edilecek
+- [ ] Ekran görüntüleri eklenecek
+
+---
+
+## 📄 Lisans
+
+Bu proje kişisel bir tanıtım çalışmasıdır. Lisans eklenmemiştir; kullanmadan önce proje sahibiyle iletişime geçin.
