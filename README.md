@@ -64,11 +64,12 @@ https://halilbraim.github.io/buyuk-universite-tanitim-projesi/
 
 ## 📌 Bilinen Eksikler / Yapılacaklar
 
-- [ ] Kampüs ve yurt istatistikleri resmî kaynaklardan (firat.edu.tr, KYK) teyit edilecek
+- [x] Öğrenci ve akademik personel sayıları [UBYS](https://ubys.firat.edu.tr/) verisinden alındı (Aralık 2026)
+- [ ] Fakülte sayısı ve yurt bilgileri resmî kaynaklardan teyit edilecek
 - [ ] Ekran görüntüleri eklenecek
 
 ---
 
 ## 📄 Lisans
 
-Bu proje kişisel bir tanıtım çalışmasıdır. Lisans eklenmemiştir; kullanmadan önce proje sahibiyle iletişime geçin.
+[MIT](LICENSE). Bu proje kişisel bir çalışmadır, Fırat Üniversitesi'nin resmî sitesi değildir.
